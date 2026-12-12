@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Reply Keyboard</string>
+    <string name="keyboard_name">AI Reply Keyboard</string>
+    <string name="notification_listener_name">AI Reply Message Reader</string>
+</resources>
